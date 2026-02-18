@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Evolución de los Lenguajes de Programación</title>
+
+<style>
+body{
+    font-family:'Segoe UI',sans-serif;
+    margin:0;
+    background:linear-gradient(to right,#141e30,#243b55);
+    color:white;
+    text-align:center;
+}
+
+h1{margin:20px;}
+
+.timeline{
+    position:relative;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.container{
+    padding:20px;
+    position:relative;
+    width:50%;
+}
+
+.left{left:0;}
+.right{left:50%;}
+
+.content{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.3s;
+    backdrop-filter:blur(6px);
+}
+
+.content:hover{
+    transform:scale(1.05);
+    background:rgba(255,255,255,0.18);
+}
+
+.details{
+    display:none;
+    margin-top:15px;
+    animation:fadeIn 0.4s ease-in-out;
+    text-align:left;
+}
+
+.details img{
+    width:110px;
+    height:110px;
+    object-fit:contain;
+    margin:10px 0;
+    background:white;
+    padding:8px;
+    border-radius:10px;
+}
+
+.line{
+    position:absolute;
+    width:4px;
+    background:white;
+    top:0;
+    bottom:0;
+    left:50%;
+    margin-left:-2px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(-10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@media(max-width:768px){
+    .container{width:100%; left:0 !important;}
+    .line{left:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Evolución e Impacto de los Lenguajes de Programación</h1>
+<p>Haz clic en cada lenguaje para conocer su impacto y usos específicos</p>
+
+<div class="timeline">
+<div class="line"></div>
+
+<!-- FORTRAN -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1957 - FORTRAN</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Fortran_logo.svg" alt="Logo Fortran">
+<p><strong>Impacto:</strong> Primer lenguaje de alto nivel ampliamente adoptado.</p>
+<p><strong>Usos:</strong> Simulación científica, cálculos matemáticos, modelado climático, ingeniería.</p>
+</div>
+</div>
+</div>
+
+<!-- COBOL -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1959 - COBOL</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/COBOL_logo.svg/512px-COBOL_logo.svg.png" alt="Logo COBOL">
+<p><strong>Impacto:</strong> Base de sistemas empresariales y financieros.</p>
+<p><strong>Usos:</strong> Sistemas bancarios, nóminas, seguros, sistemas gubernamentales y mainframes.</p>
+</div>
+</div>
+</div>
+
+<!-- BASIC -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1964 - BASIC</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Basic_logo.svg/512px-Basic_logo.svg.png" alt="Logo BASIC">
+<p><strong>Impacto:</strong> Democratizó el aprendizaje de la programación.</p>
+<p><strong>Usos:</strong> Educación, primeros microordenadores, desarrollo inicial de software personal.</p>
+</div>
+</div>
+</div>
+
+<!-- C -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1972 - C</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" alt="Logo C">
+<p><strong>Impacto:</strong> Base de sistemas operativos modernos.</p>
+<p><strong>Usos:</strong> Sistemas operativos, firmware, sistemas embebidos, software de alto rendimiento.</p>
+</div>
+</div>
+</div>
+
+<!-- C++ -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1983 - C++</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="Logo C++">
+<p><strong>Impacto:</strong> Programación orientada a objetos a gran escala.</p>
+<p><strong>Usos:</strong> Videojuegos, motores gráficos, software financiero, tiempo real.</p>
+</div>
+</div>
+</div>
+
+<!-- Python -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1991 - Python</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Logo Python">
+<p><strong>Impacto:</strong> Simplificó la programación moderna.</p>
+<p><strong>Usos:</strong> Inteligencia Artificial, ciencia de datos, automatización, desarrollo web.</p>
+</div>
+</div>
+</div>
+
+<!-- Java -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1995 - Java</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" alt="Logo Java">
+<p><strong>Impacto:</strong> Aplicaciones multiplataforma.</p>
+<p><strong>Usos:</strong> Android, sistemas bancarios, backend empresarial.</p>
+</div>
+</div>
+</div>
+
+<!-- JavaScript -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1995 - JavaScript</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="Logo JavaScript">
+<p><strong>Impacto:</strong> Transformó la web en interactiva.</p>
+<p><strong>Usos:</strong> Frontend, backend con Node.js, apps móviles híbridas.</p>
+</div>
+</div>
+</div>
+
+<!-- PHP -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>1995 - PHP</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" alt="Logo PHP">
+<p><strong>Impacto:</strong> Impulsó el desarrollo web dinámico.</p>
+<p><strong>Usos:</strong> Sitios web dinámicos, WordPress, comercio electrónico.</p>
+</div>
+</div>
+</div>
+
+<!-- C# -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>2000 - C#</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Csharp_Logo.png" alt="Logo C#">
+<p><strong>Impacto:</strong> Pilar del ecosistema Microsoft.</p>
+<p><strong>Usos:</strong> Aplicaciones Windows, Unity, servicios empresariales.</p>
+</div>
+</div>
+</div>
+
+<!-- Go -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>2009 - Go</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Go_Logo_Blue.svg" alt="Logo Go">
+<p><strong>Impacto:</strong> Optimizado para sistemas distribuidos.</p>
+<p><strong>Usos:</strong> Microservicios, cloud computing, herramientas DevOps.</p>
+</div>
+</div>
+</div>
+
+<!-- Rust -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>2010 - Rust</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" alt="Logo Rust">
+<p><strong>Impacto:</strong> Seguridad en memoria con alto rendimiento.</p>
+<p><strong>Usos:</strong> Blockchain, WebAssembly, sistemas críticos.</p>
+</div>
+</div>
+</div>
+
+<!-- Kotlin -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>2011 - Kotlin</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Kotlin_Icon.png" alt="Logo Kotlin">
+<p><strong>Impacto:</strong> Modernizó el desarrollo Android.</p>
+<p><strong>Usos:</strong> Apps Android, backend, multiplataforma.</p>
+</div>
+</div>
+</div>
+
+<!-- TypeScript -->
+<div class="container right">
+<div class="content" onclick="toggleDetails(this)">
+<h2>2012 - TypeScript</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Typescript.svg" alt="Logo TypeScript">
+<p><strong>Impacto:</strong> Añadió tipado estático a JavaScript.</p>
+<p><strong>Usos:</strong> Aplicaciones web escalables, Angular, grandes proyectos frontend/backend.</p>
+</div>
+</div>
+</div>
+
+<!-- Swift (Movido al final) -->
+<div class="container left">
+<div class="content" onclick="toggleDetails(this)">
+<h2>2014 - Swift</h2>
+<div class="details">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Swift_logo.svg" alt="Logo Swift">
+<p><strong>Impacto:</strong> Modernizó el ecosistema Apple.</p>
+<p><strong>Usos:</strong> Aplicaciones iOS, macOS, desarrollo móvil seguro.</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<script>
+function toggleDetails(element){
+    const allDetails=document.querySelectorAll(".details");
+    allDetails.forEach(d=>{
+        if(d!==element.querySelector(".details")){
+            d.style.display="none";
+        }
+    });
+    const details=element.querySelector(".details");
+    details.style.display=details.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>
